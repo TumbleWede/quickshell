@@ -17,9 +17,10 @@ TextButton {
 
         // Layout
         anchor.rect.x: 0
-        anchor.rect.y: root.height
+        anchor.rect.y: root.height + 4
         implicitWidth: 82
         implicitHeight: 74
+        color: "transparent"
 
         // Appearance
         visible: false
@@ -29,14 +30,16 @@ TextButton {
             anchors.fill: parent
             color: colBg
             border.color: colBorder
-            border.width: 1
+            border.width: 2
+
+            radius: 6
 
             ColumnLayout {
                 id: menuColumn
 
                 // Layout
                 anchors.fill: parent
-                anchors.margins: 1
+                anchors.margins: 2
                 spacing: 0
 
                 // Content

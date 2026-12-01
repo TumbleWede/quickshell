@@ -38,21 +38,23 @@ TextButton {
         id: popup
         anchor.window: root.panelWindow
         anchor.rect.x: root.x
-        anchor.rect.y: root.height
+        anchor.rect.y: root.height + 4
         implicitWidth: infoColumn.implicitWidth + doublePadding
-        implicitHeight: infoColumn.implicitHeight + 2
+        implicitHeight: infoColumn.implicitHeight + 8
         visible: false
+        color: "transparent"
 
         Rectangle {
             anchors.fill: parent
             color: colBg
             border.color: colBorder
-            border.width: 1
+            border.width: 2
+            radius: 6
 
             ColumnLayout {
                 id: infoColumn
                 anchors.fill: parent
-                anchors.margins: 1
+                anchors.margins: 2
                 anchors.leftMargin: 4
                 spacing: 0
 
